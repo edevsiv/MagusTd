@@ -64,19 +64,23 @@ do raio dele.
 
 ### Build pronto — Linux x86-64
 
+Baixe `MagusTD-1.0.0-linux-x64.tar.gz` (e o `.sha256`) na página de
+[Releases](https://github.com/edevsiv/MagusTd/releases) do GitHub, depois:
+
 ```bash
 tar -xzf MagusTD-1.0.0-linux-x64.tar.gz
 ./MagusTD/MagusTD
 ```
 
 O binário é autocontido (PyInstaller, modo onedir). Não precisa de Python
-instalado. O save fica em `MagusTD/settings.json`.
-Checksum disponível em `dist/MagusTD-1.0.0-linux-x64.tar.gz.sha256`.
+instalado. O save fica em `MagusTD/settings.json`. Para conferir a integridade:
+`sha256sum -c MagusTD-1.0.0-linux-x64.tar.gz.sha256`.
 
 ### Build pronto — Windows x64
 
-Descompacte `MagusTD-1.0.0-windows-x64.zip` e execute `MagusTD/MagusTD.exe`.
-Checksum disponível em `dist/MagusTD-1.0.0-windows-x64.zip.sha256`.
+Baixe `MagusTD-1.0.0-windows-x64.zip` (e o `.sha256`) na página de
+[Releases](https://github.com/edevsiv/MagusTd/releases), descompacte e execute
+`MagusTD/MagusTD.exe`.
 
 ### A partir do código
 

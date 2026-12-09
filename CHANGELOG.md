@@ -49,6 +49,7 @@ interna 640x360 com escala nearest-neighbour, save local de recorde.
 ### Notas
 
 - A base é o catálogo em `magustd/config.py` e a tabela de ondas em
-  `magustd/waves.py`; parte dos 13 tipos de inimigos do catálogo entra nas
-  ondas atuais e os demais são escalonados por ele (ver "Limitações
-  conhecidas" em `ARCHITECTURE.md`).
+  `magustd/waves.py`. Os 13 tipos de inimigos estão no catálogo/arte; as 20
+  ondas atuais usam um subconjunto (chefes nas ondas 10 e 20) e os demais já
+  podem ser incluídos editando `WAVES` (ver "Limitações conhecidas / notas" em
+  `ARCHITECTURE.md`).

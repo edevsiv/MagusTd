@@ -36,5 +36,6 @@ SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy "dist/MagusTD/MagusTD" --selftest
 
 echo "==> empacotando"
 tar -C dist -czf "dist/$NAME.tar.gz" MagusTD
+(cd dist && sha256sum "$NAME.tar.gz" > "$NAME.tar.gz.sha256")
 ls -lh "dist/$NAME.tar.gz"
-echo "ok: dist/MagusTD/MagusTD e dist/$NAME.tar.gz"
+echo "ok: dist/MagusTD/MagusTD e dist/$NAME.tar.gz (sha256 em dist/$NAME.tar.gz.sha256)"

@@ -202,7 +202,7 @@ considerar o balanceamento pronto.
 - O catálogo `ENEMIES` e a arte em `art.py` definem 13 tipos; as 20 ondas usam
   um subconjunto deles (incluindo `boss` na onda 10 e `boss_void`/`golem_heavy`/
   `wraith_drain` na onda 20). Para incluir outros tipos nas ondas, edite
-  `WAVES` em `waves.py`.
+  `WAVES` em `waves.py` (a prévia `waves.preview()` lista os tipos presentes).
 - As cinco magias têm cooldown individual. R (Raio de Corrente) e T (Domínio do
   Tempo) estão posicionadas como magias de reta final (a partir da onda 15 no
   desenho de jogo), mas o código atual não impõe trava de onda — elas podem ser

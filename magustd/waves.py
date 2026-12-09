@@ -71,8 +71,15 @@ def preview(wave: int) -> list[tuple[str, int]]:
     counts: dict[str, int] = {}
     for kind, count, _gap, _delay in WAVES[wave - 1]:
         counts[kind] = counts.get(kind, 0) + count
-    order = ["slime", "wisp", "golem", "wraith", "boss"]
-    return [(k, counts[k]) for k in order if k in counts]
+    # ordem estável: conhecidos primeiro, depois quaisquer tipos novos
+    order = ["slime", "wisp", "golem", "wraith", "specter", "golem_heavy",
+             "slime_split", "wisp_burn", "wraith_drain", "crystal_golem",
+             "wisp_shock", "boss", "boss_void"]
+    result = [(k, counts[k]) for k in order if k in counts]
+    for k in counts:
+        if k not in order:
+            result.append((k, counts[k]))
+    return result
 
 
 def wave_hp(wave: int) -> float:
